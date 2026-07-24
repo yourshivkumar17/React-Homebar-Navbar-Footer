@@ -1,17 +1,17 @@
 # Studio Loop — Mini React Site
 
-Chota sa React project jisme Navbar, Home page, aur Footer hai.
+Studio Loop is a mini React website containing a Navbar, Home page, and Footer, built with plain React components and CSS without any extra libraries
 
-## Kaise chalayein
+## How To Run
 
 ```bash
 npm install
 npm run dev
 ```
 
-Fir browser me `http://localhost:5173` khol lo.
+Then open http://localhost:5173 in your browser.
 
-## Build karne ke liye
+## To Build
 
 ```bash
 npm run build
@@ -32,5 +32,4 @@ index.html
 package.json
 ```
 
-Design aur copy ko apni marzi se change kar sakte ho — sab kuch plain React
-components aur CSS me hai, koi extra library nahi lagi.
+You can change the design and text however you like, as everything is written in basic React components and CSS.
